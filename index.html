@@ -45,7 +45,9 @@
       
       <!-- Brand Logo -->
       <a href="#inicio" class="brand" aria-label="Ir al inicio - Ivan Palencia">
-        <div class="brand-icon" aria-hidden="true">IP</div>
+        <div class="brand-icon" aria-hidden="true">
+            <img src="assets/icons/favicon.svg" alt="">
+        </div>
         <div class="brand-text">
           <span class="brand-name">Ivan Palencia</span>
           <span class="brand-role">Data &amp; Software</span>
@@ -447,35 +449,35 @@
 
         <div class="projects-stack">
           
-          <!-- PROYECTO 1: Sistema de Analítica para la Circularidad -->
+          <!-- PROYECTO 1: Tesserak — Suite Empresarial SaaS Multi-empresa -->
           <article class="project-card" aria-labelledby="proj-1-title">
             <div class="project-preview">
-              <img src="assets/images/cirkucore-interfaz.png" alt="Interfaz de la plataforma CirkuCore - Sistema de analítica para la circularidad" class="project-image" loading="lazy">
+              <img src="assets/images/tesserak-interfaz.jpg" alt="Interfaz principal de Tesserak - Suite Empresarial SaaS Multi-empresa" class="project-image" loading="lazy">
             </div>
 
             <div class="project-story">
               <div class="project-header-meta">
-                <span class="project-type">Sistemas de Información &amp; Circularidad</span>
-                <span class="project-status badge--status">Demo disponible</span>
+                <span class="project-type">SaaS Multi-empresa &amp; ERP / CRM</span>
+                <span class="project-status badge--status">Arquitectura Full-Stack</span>
               </div>
 
-              <h3 id="proj-1-title" class="project-title">Sistema de Analítica para la Circularidad</h3>
+              <h3 id="proj-1-title" class="project-title">Tesserak — Suite Empresarial</h3>
               <p class="project-summary">
-                Plataforma de información y analítica orientada a la trazabilidad del ciclo de vida de los materiales, monitoreo de flujos y valorización de residuos empresariales.
+                Plataforma SaaS multi-empresa para la gestión comercial y operativa integral: CRM, campañas de marketing, ventas, compras, inventario, terceros, productos, listas de precios y programas de lealtad.
               </p>
 
               <div class="project-steps">
                 <div class="project-step-item">
                   <span class="project-step-label">Problema:</span>
-                  <span class="project-step-desc">Falta de trazabilidad y control sobre el ciclo de vida de los materiales, los manifiestos de residuos y el cumplimiento de metas de reducción y reutilización. A esto se suma la limitada capacidad para identificar las causas y áreas responsables de una mayor generación de residuos, dificultando la implementación de acciones de mejora efectivas.</span>
+                  <span class="project-step-desc">Empresas operando con herramientas desconectadas para CRM, facturación, compras, inventarios y fidelización, sin aislamiento multi-sucursal ni trazabilidad centralizada de sus operaciones.</span>
                 </div>
                 <div class="project-step-item">
                   <span class="project-step-label">Solución:</span>
-                  <span class="project-step-desc">Desarrollo de una arquitectura de datos que permite registrar y relacionar las entradas de materias primas, los productos generados, las salidas y el aprovechamiento de residuos, facilitando la trazabilidad del ciclo de vida de los materiales y el seguimiento de indicadores como tasas de valorización y aprovechamiento.</span>
+                  <span class="project-step-desc">Arquitectura monorepo cliente-servidor con backend en Go (Gin + GORM), PostgreSQL multi-tenant con claves foráneas compuestas, RBAC multi-rol aditivo, migraciones SQL versionadas y frontend reactivo en Angular 22 con Signals y contenedores Docker.</span>
                 </div>
                 <div class="project-step-item">
                   <span class="project-step-label">Impacto:</span>
-                  <span class="project-step-desc"><strong>Trazabilidad integral y control operativo</strong>, permitiendo auditar el flujo de materiales, identificar focos críticos de generación de residuos y fundamentar decisiones estratégicas de circularidad con datos verificables.</span>
+                  <span class="project-step-desc"><strong>Suite empresarial unificada</strong> que integra el ciclo comercial y operativo en tiempo real, con control de stock atómico, consecutivos automáticos, redención y conciliación de puntos de lealtad en coalición y aislamiento seguro por empresa y sucursal.</span>
                 </div>
               </div>
 
@@ -483,11 +485,13 @@
                 <span class="tech-chip">Go</span>
                 <span class="tech-chip">PostgreSQL</span>
                 <span class="tech-chip">Angular</span>
+                <span class="tech-chip">TypeScript</span>
                 <span class="tech-chip">Docker</span>
+                <span class="tech-chip">JWT &amp; RBAC</span>
               </div>
 
               <div class="project-footer">
-                <a href="https://cirkucoredemo.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--accent" style="font-size: 0.85rem; padding: 0.55rem 1.25rem;">
+                <a href="https://demotesserak.ivanpalencia.com" target="_blank" rel="noopener noreferrer" class="btn btn--accent" style="font-size: 0.85rem; padding: 0.55rem 1.25rem;">
                   Consultar demo
                   <svg class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
@@ -498,58 +502,8 @@
           </article>
 
 
-          <!-- PROYECTO 2: Plataforma de Analítica Empresarial -->
-          <article class="project-card project-card--reverse" aria-labelledby="proj-2-title">
-            <div class="project-preview">
-              <img src="assets/images/project-enterprise-analytics.svg" alt="Mockup de la interfaz de la Plataforma de Analítica Empresarial" class="project-image" loading="lazy">
-            </div>
-
-            <div class="project-story">
-              <div class="project-header-meta">
-                <span class="project-type">Data Engineering &amp; BI</span>
-                <span class="project-status">Proyecto interno</span>
-              </div>
-
-              <h3 id="proj-2-title" class="project-title">Plataforma de Analítica Empresarial</h3>
-              <p class="project-summary">
-                Sistema integral de información orientado a la consolidación, gestión y análisis continuo del desempeño corporativo.
-              </p>
-
-              <div class="project-steps">
-                <div class="project-step-item">
-                  <span class="project-step-label">Problema:</span>
-                  <span class="project-step-desc">Datos dispersos entre hojas de cálculo aisladas y bases transaccionales, impidiendo un cálculo oportuno de indicadores estratégicos.</span>
-                </div>
-                <div class="project-step-item">
-                  <span class="project-step-label">Solución:</span>
-                  <span class="project-step-desc">Diseño de una tubería de procesamiento y modelado relacional con capa analítica centralizada para estandarizar la información.</span>
-                </div>
-                <div class="project-step-item">
-                  <span class="project-step-label">Impacto:</span>
-                  <span class="project-step-desc"><strong>Información disponible en tiempo real</strong> mediante dashboards interactivos, reduciendo drásticamente el tiempo de elaboración de reportes mensuales.</span>
-                </div>
-              </div>
-
-              <div class="project-techs">
-                <span class="tech-chip">Python</span>
-                <span class="tech-chip">SQL</span>
-                <span class="tech-chip">PostgreSQL</span>
-                <span class="tech-chip">Polars</span>
-                <span class="tech-chip">Dash</span>
-              </div>
-
-              <div class="project-footer">
-                <a href="https://indicadores.estrategiasfractal.com/" class="project-link">
-                  Consultar sobre esta solución
-                  <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- PROYECTO 3: Predicción del Ticket de Compra mediante Machine Learning -->
-          <article class="project-card" aria-labelledby="proj-3-title">
+          <!-- PROYECTO 2: Predicción del Ticket de Compra mediante Machine Learning -->
+          <article class="project-card project-card--reverse" aria-labelledby="proj-3-title">
             <div class="project-preview">
               <img src="assets/images/project-predictive-models.svg" alt="Visualización de predicción del ticket de compra y evaluación del modelo de Machine Learning" class="project-image" loading="lazy">
             </div>
